@@ -1,13 +1,13 @@
 Welcome to the swEtsy wiki!
 
-## [Backend API Routes](https://github.com/Jaircarbajal91/swEtsy-clone/wiki/Backend-API-Routes)
+## [Backend API Routes](https://github.com/Jaircarbajal91/swEtsy/wiki/Backend-API-Routes)
 
-## [DB Schema](https://github.com/Jaircarbajal91/etsy-clone/wiki/DB-Schema)
+## [DB Schema](https://github.com/Jaircarbajal91/swEtsy/wiki/DB-Schema)
 ### 
 
-## [Feature List](https://github.com/Jaircarbajal91/etsy-clone/wiki/Feature-List)
+## [Feature List](https://github.com/Jaircarbajal91/swEtsy/wiki/Feature-List)
 
-## [Front End Routes](https://github.com/Jaircarbajal91/swEtsy-clone/wiki/Frontend-Routes)
+## [Front End Routes](https://github.com/Jaircarbajal91/swEtsy/wiki/Frontend-Routes)
 
-## [User Stories](https://github.com/Jaircarbajal91/etsy-clone/wiki/User-Stories)
+## [User Stories](https://github.com/Jaircarbajal91/swEtsy/wiki/User-Stories)
 
