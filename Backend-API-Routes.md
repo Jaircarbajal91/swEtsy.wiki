@@ -4,7 +4,7 @@
 ### Users
 
 
-* Get the current user : `GET` `api/user/mypage`
+* Get the current user : `GET` `api/users/mypage`
 
 * Sign up a user: `POST` `api/user/signup`
 
@@ -21,7 +21,7 @@
 
 * READ detail of one product: `GET` `api/products/:id`
 
-* READ all products created by the user: `GET` `api/user/myproducts`
+* READ all products created by the user: `GET` `api/users/myproducts`
 
 * CREATE a product: `POST` `api/products`
 
