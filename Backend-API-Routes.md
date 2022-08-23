@@ -37,11 +37,11 @@
 
 * READ all products in the cart: `GET` `api/cart`
 
-* CREATE a product to the cart: `POST` `api/product/:id/cart`
+* CREATE a product to the cart: `POST` `api/products/:id/cart`
 
-* UPDATE a product in the cart: `PUT` `api/product/:id/cart`
+* UPDATE a product in the cart: `PUT` `api/cart/:id`
 
-* DELETE a product in the cart: `DELETE` `api/product/:id/cart`
+* DELETE a product in the cart: `DELETE` `api/cart/:id`
 
 * DELETE all products in the cart: `DELETE` `api/cart` 
 
