@@ -51,7 +51,7 @@
 
 * READ all comments / reviews for specific product: `GET` `api/products/:id/reviews`
 
-* READ all comments / reviews published by the current user: `GET` `api/users/myrevies`
+* READ all comments / reviews published by the current user: `GET` `api/users/myreviews`
 
 * UPDATE a comment / review: `PUT` `api/reviews/:id`
 
