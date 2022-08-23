@@ -37,11 +37,11 @@
 
 * READ all products in the cart: `GET` `api/cart`
 
-* CREATE a product to the cart: `POST` `api/cart`
+* CREATE a product to the cart: `POST` `api/product/:id/cart`
 
-* UPDATE a product in the cart: `PUT` `api/cart`
+* UPDATE a product in the cart: `PUT` `api/product/:id/cart`
 
-* DELETE a product in the cart: `DELETE` `api/cart/:productId`
+* DELETE a product in the cart: `DELETE` `api/product/:id/cart`
 
 * DELETE all products in the cart: `DELETE` `api/cart` 
 
@@ -50,6 +50,8 @@
 * CREATE  a comment / review: `POST` `api/products/:id/reviews`
 
 * READ all comments / reviews for specific product: `GET` `api/products/:id/reviews`
+
+* READ all comments / reviews published by the current user: `GET` `api/users/myrevies`
 
 * UPDATE a comment / review: `PUT` `api/reviews/:id`
 
