@@ -64,7 +64,7 @@
 
 *  Query Parameters:
 	* page: integer, minimum:1, default:1
-	* size: integer, minimum:0, maximum: 20, default: 20
+	* size: integer, minimum:1, maximum: 20, default: 20
 	* name & description: keyword search, string
 	* minPrice: float, optional
 	* maxPrice: float,optional
