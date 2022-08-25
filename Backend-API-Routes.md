@@ -53,7 +53,7 @@
 
 * READ all comments / reviews published by the current user: `GET` `api/users/myreviews`
 
-* UPDATE a comment / review: `PUT` `api/reviews/:id`
+* UPDATE a comment / review: `PUT` `api/products/:prodId/reviews/:reviewId`
 
 * DELETE a comment / review: `DELETE` `api/reviews/:id`
 
