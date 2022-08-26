@@ -68,10 +68,8 @@
 	* name & description: keyword search, string
 	* minPrice: float, optional
 	* maxPrice: float,optional
-	* ownerId: integer, optional
 
 * Sort rules:
 	* Lowest Price First
 	* Highest Price First
-	* Top Customer Reviews
 	* Most Recent Published
