@@ -9,8 +9,6 @@
 
 * READ detail of one product
 
-* READ all products created by the user
-
 * CREATE a product
 
 * UPDATE the detail of one product
