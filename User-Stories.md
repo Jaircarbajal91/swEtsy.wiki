@@ -101,12 +101,12 @@
     * I can remove items from my cart
       * So that when I no longer want to buy the product it will no longer be in my shopping cart
 
-### Deleting all products in my Cart
+### Buying all products in my Cart
 
-* As a logged in user, I want to be able to empty my shopping cart easily
+* As a logged in user, I want to be able to buy all products in my shopping cart
   * When I'm on the `/cart` page
-    * I can empty my cart with one click
-      * So that I don't need to click every delete button of the products in my cart
+    * I can purchase all products with one click
+      * So that the cart will be empty
 
 ## Reviews
 
