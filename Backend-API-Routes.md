@@ -21,8 +21,6 @@
 
 * READ detail of one product: `GET` `api/products/:id`
 
-* READ all products created by the user: `GET` `api/users/myproducts`
-
 * CREATE a product: `POST` `api/products`
 
 * UPDATE the detail of one product: `PUT` `api/products/:id`
