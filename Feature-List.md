@@ -29,7 +29,7 @@
 
 * DELETE a product in the cart
 
-* DELETE all products in the cart
+* DELETE all products in the cart (Will be triggered by a "buy" action)
 
 ### Reviews
 
