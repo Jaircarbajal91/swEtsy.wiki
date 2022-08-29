@@ -11,3 +11,4 @@ Welcome to the swEtsy wiki!
 
 ## [User Stories](https://github.com/Jaircarbajal91/swEtsy/wiki/User-Stories)
 
+## [Redux Store Shape](https://github.com/Jaircarbajal91/swEtsy/wiki/Redux-Store-Shape)
